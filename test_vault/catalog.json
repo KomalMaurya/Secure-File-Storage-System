@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "count": 1,
+  "files": [
+    {
+      "id": "file_6b047c83_6dabd9dd",
+      "original_filename": "confidential_contract.txt",
+      "alias": "contract_v1",
+      "original_size": 79,
+      "original_sha256": "0f52e60f4678a08b30b8fda5e214eb252330cec79beeb01d863a39a6f19af2c9",
+      "upload_timestamp": "2026-11-23 23:18:51",
+      "encrypted_relpath": "files/file_6b047c83_6dabd9dd.enc",
+      "encrypted_size": 139,
+      "encrypted_sha256": "f39761e5f717fec3e7627ba054afbb61912334cf85d3bc219a6788f7dcc30c38"
+    }
+  ]
+}
